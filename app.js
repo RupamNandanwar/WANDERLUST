@@ -106,7 +106,7 @@ app.all("*", (req, res, next) => {
 
 app.use((err, req, res, next) => {
     let {statusCode = 500, message = "Some Error"} = err;
-    res.status(statusCode).render("error.ejs",  { message });g
+    res.status(statusCode).render("error.ejs",  { message });
 })
 
 app.listen(8080,()=>{
